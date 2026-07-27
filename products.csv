@@ -1,0 +1,301 @@
+product_id,category,price_ghs
+1,Beauty & Personal Care,312.13
+2,Phones & Tablets,6745.67
+3,Beauty & Personal Care,95.71
+4,Electronics,1288.52
+5,Home & Kitchen,152.99
+6,Fashion,583.12
+7,Beauty & Personal Care,326.73
+8,Home & Kitchen,933.72
+9,Home & Kitchen,1230.68
+10,Home & Kitchen,765.32
+11,Beauty & Personal Care,246.95
+12,Home & Kitchen,1807.41
+13,Electronics,2739.47
+14,Groceries,263.34
+15,Fashion,324.7
+16,Beauty & Personal Care,74.82
+17,Fashion,384.71
+18,Groceries,144.05
+19,Phones & Tablets,7504.67
+20,Home & Kitchen,1010.14
+21,Groceries,126.83
+22,Fashion,400.94
+23,Groceries,162.83
+24,Beauty & Personal Care,162.29
+25,Fashion,594.17
+26,Fashion,202.25
+27,Electronics,1737.42
+28,Fashion,522.72
+29,Beauty & Personal Care,21.28
+30,Beauty & Personal Care,96.48
+31,Electronics,3583.64
+32,Beauty & Personal Care,81.73
+33,Home & Kitchen,2465.22
+34,Electronics,2838.75
+35,Groceries,183.24
+36,Beauty & Personal Care,80.94
+37,Phones & Tablets,2528.21
+38,Fashion,380.34
+39,Beauty & Personal Care,228.83
+40,Home & Kitchen,1971.69
+41,Fashion,183.46
+42,Phones & Tablets,5332.27
+43,Home & Kitchen,762.89
+44,Fashion,364.45
+45,Fashion,374.87
+46,Fashion,99.45
+47,Groceries,169.1
+48,Home & Kitchen,79.25
+49,Fashion,315.69
+50,Phones & Tablets,5670.92
+51,Home & Kitchen,228.44
+52,Groceries,282.23
+53,Beauty & Personal Care,194.33
+54,Fashion,564.9
+55,Fashion,91.22
+56,Groceries,285.47
+57,Phones & Tablets,1140.82
+58,Home & Kitchen,1180.66
+59,Fashion,564.66
+60,Phones & Tablets,2091.85
+61,Phones & Tablets,567.84
+62,Home & Kitchen,1993.12
+63,Phones & Tablets,4888.3
+64,Phones & Tablets,4257.19
+65,Fashion,49.58
+66,Phones & Tablets,5329.88
+67,Fashion,127.83
+68,Phones & Tablets,7470.21
+69,Fashion,420.86
+70,Groceries,215.04
+71,Beauty & Personal Care,108.38
+72,Fashion,532.03
+73,Phones & Tablets,4440.54
+74,Beauty & Personal Care,345.69
+75,Phones & Tablets,2386.3
+76,Phones & Tablets,6117.06
+77,Beauty & Personal Care,238.34
+78,Electronics,385.67
+79,Home & Kitchen,1043.09
+80,Phones & Tablets,1716.11
+81,Groceries,114.16
+82,Phones & Tablets,3251.81
+83,Groceries,147.73
+84,Fashion,372.17
+85,Fashion,355.46
+86,Home & Kitchen,145.53
+87,Electronics,4529.07
+88,Groceries,285.26
+89,Home & Kitchen,904.27
+90,Beauty & Personal Care,88.3
+91,Home & Kitchen,1373.0
+92,Beauty & Personal Care,287.87
+93,Groceries,206.88
+94,Phones & Tablets,5013.24
+95,Fashion,113.35
+96,Electronics,5037.27
+97,Electronics,2611.17
+98,Phones & Tablets,2005.31
+99,Fashion,79.17
+100,Electronics,2558.64
+101,Home & Kitchen,1564.03
+102,Home & Kitchen,1680.18
+103,Phones & Tablets,7713.07
+104,Groceries,54.41
+105,Fashion,591.89
+106,Phones & Tablets,5341.0
+107,Fashion,288.91
+108,Electronics,5340.35
+109,Beauty & Personal Care,283.9
+110,Groceries,111.13
+111,Fashion,533.93
+112,Electronics,4033.03
+113,Groceries,212.66
+114,Groceries,269.95
+115,Electronics,2745.66
+116,Fashion,404.44
+117,Beauty & Personal Care,302.98
+118,Electronics,2778.25
+119,Groceries,34.2
+120,Home & Kitchen,1940.03
+121,Phones & Tablets,668.19
+122,Beauty & Personal Care,292.81
+123,Home & Kitchen,2281.64
+124,Phones & Tablets,2971.66
+125,Groceries,39.6
+126,Fashion,162.73
+127,Fashion,350.5
+128,Beauty & Personal Care,378.21
+129,Home & Kitchen,1305.09
+130,Phones & Tablets,1168.08
+131,Fashion,387.84
+132,Phones & Tablets,5942.91
+133,Phones & Tablets,3328.28
+134,Phones & Tablets,5855.66
+135,Phones & Tablets,2801.14
+136,Fashion,479.78
+137,Home & Kitchen,885.63
+138,Electronics,1611.03
+139,Home & Kitchen,2203.99
+140,Beauty & Personal Care,228.42
+141,Fashion,192.54
+142,Groceries,281.18
+143,Beauty & Personal Care,282.52
+144,Home & Kitchen,590.72
+145,Phones & Tablets,5032.75
+146,Fashion,526.1
+147,Beauty & Personal Care,284.54
+148,Fashion,169.51
+149,Groceries,198.17
+150,Fashion,382.92
+151,Phones & Tablets,6620.5
+152,Home & Kitchen,486.42
+153,Groceries,212.89
+154,Fashion,45.6
+155,Beauty & Personal Care,284.55
+156,Fashion,577.45
+157,Home & Kitchen,477.25
+158,Groceries,100.28
+159,Groceries,179.03
+160,Phones & Tablets,5939.44
+161,Fashion,226.29
+162,Beauty & Personal Care,272.42
+163,Phones & Tablets,7224.45
+164,Beauty & Personal Care,296.09
+165,Home & Kitchen,1792.01
+166,Fashion,247.72
+167,Groceries,274.31
+168,Fashion,188.07
+169,Electronics,1311.15
+170,Groceries,115.62
+171,Beauty & Personal Care,267.06
+172,Phones & Tablets,6934.92
+173,Electronics,879.26
+174,Groceries,246.0
+175,Fashion,493.31
+176,Fashion,364.54
+177,Fashion,463.57
+178,Electronics,1173.1
+179,Groceries,59.18
+180,Electronics,5190.52
+181,Groceries,154.46
+182,Home & Kitchen,652.55
+183,Fashion,422.58
+184,Fashion,538.37
+185,Phones & Tablets,5168.88
+186,Home & Kitchen,901.0
+187,Electronics,2951.1
+188,Electronics,4538.39
+189,Fashion,68.48
+190,Beauty & Personal Care,102.52
+191,Home & Kitchen,1183.33
+192,Home & Kitchen,1530.39
+193,Beauty & Personal Care,148.88
+194,Fashion,200.08
+195,Electronics,344.17
+196,Beauty & Personal Care,32.39
+197,Groceries,90.82
+198,Fashion,332.39
+199,Phones & Tablets,4584.06
+200,Fashion,311.6
+201,Groceries,128.87
+202,Electronics,1588.52
+203,Fashion,258.4
+204,Groceries,50.24
+205,Home & Kitchen,332.39
+206,Fashion,200.97
+207,Beauty & Personal Care,398.23
+208,Groceries,104.68
+209,Fashion,563.78
+210,Fashion,253.59
+211,Home & Kitchen,1125.57
+212,Phones & Tablets,6437.38
+213,Electronics,652.47
+214,Home & Kitchen,496.67
+215,Phones & Tablets,7798.57
+216,Phones & Tablets,4195.56
+217,Electronics,361.43
+218,Beauty & Personal Care,38.0
+219,Beauty & Personal Care,364.75
+220,Phones & Tablets,7024.91
+221,Groceries,142.94
+222,Fashion,123.04
+223,Beauty & Personal Care,335.51
+224,Electronics,2015.14
+225,Phones & Tablets,3526.75
+226,Home & Kitchen,1722.07
+227,Phones & Tablets,3021.17
+228,Home & Kitchen,1590.24
+229,Fashion,534.61
+230,Electronics,4804.5
+231,Fashion,247.52
+232,Beauty & Personal Care,129.42
+233,Groceries,92.8
+234,Electronics,2156.69
+235,Home & Kitchen,1259.12
+236,Home & Kitchen,1070.66
+237,Phones & Tablets,1324.13
+238,Phones & Tablets,1558.61
+239,Beauty & Personal Care,150.31
+240,Phones & Tablets,4627.89
+241,Fashion,367.82
+242,Phones & Tablets,4043.79
+243,Beauty & Personal Care,300.73
+244,Fashion,450.23
+245,Phones & Tablets,3592.73
+246,Fashion,100.93
+247,Home & Kitchen,1348.93
+248,Beauty & Personal Care,164.96
+249,Home & Kitchen,387.91
+250,Groceries,294.73
+251,Phones & Tablets,3147.12
+252,Phones & Tablets,5118.64
+253,Phones & Tablets,4073.99
+254,Home & Kitchen,399.93
+255,Beauty & Personal Care,41.11
+256,Phones & Tablets,5118.42
+257,Beauty & Personal Care,113.87
+258,Home & Kitchen,646.95
+259,Electronics,5746.16
+260,Beauty & Personal Care,195.47
+261,Beauty & Personal Care,31.18
+262,Home & Kitchen,882.61
+263,Electronics,3548.5
+264,Electronics,2038.55
+265,Home & Kitchen,115.79
+266,Home & Kitchen,1138.56
+267,Home & Kitchen,309.47
+268,Fashion,382.92
+269,Home & Kitchen,1567.99
+270,Fashion,51.52
+271,Electronics,1814.93
+272,Home & Kitchen,1063.53
+273,Groceries,169.58
+274,Home & Kitchen,775.36
+275,Beauty & Personal Care,129.34
+276,Fashion,590.32
+277,Beauty & Personal Care,35.91
+278,Home & Kitchen,2473.16
+279,Fashion,57.22
+280,Groceries,93.62
+281,Phones & Tablets,4101.42
+282,Home & Kitchen,401.08
+283,Phones & Tablets,1338.32
+284,Groceries,84.33
+285,Fashion,584.9
+286,Beauty & Personal Care,164.44
+287,Phones & Tablets,4658.16
+288,Fashion,431.45
+289,Groceries,225.24
+290,Phones & Tablets,5597.92
+291,Beauty & Personal Care,148.03
+292,Fashion,93.68
+293,Fashion,190.58
+294,Home & Kitchen,565.22
+295,Home & Kitchen,383.88
+296,Beauty & Personal Care,29.31
+297,Beauty & Personal Care,375.58
+298,Fashion,554.99
+299,Fashion,58.74
+300,Phones & Tablets,1632.75

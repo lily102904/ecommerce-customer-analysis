@@ -1,0 +1,6 @@
+Date,Customer_ID,Age,Product,Quantity,Price,Revenue,Location,Payment_Type,Feedback,Discount,Total Price
+2024-01-01,C001,25.0,Electronics,1.0,299.99,299.99,North,Credit Card,Positive,10.0,299.99
+2024-01-02,C002,,Groceries,10.0,15.5,155.0,South,Cash,,5.0,155.0
+2024-01-03,C003,30.0,Clothing,3.0,45.0,135.0,West,Credit Card,Negative,0.0,135.0
+2024-01-05,C004,30.0,Clothing,2.0,,,East,Credit Card,Positive,10.0,
+2024-01-06,C005,35.0,Electronics,1.0,299.99,,North,Cash,Positive,20.0,299.99
